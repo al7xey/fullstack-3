@@ -1,0 +1,28 @@
+﻿<section class="home-grid">
+  <article class="card block">
+    <h2>Новая заметка</h2>
+    <form id="note-form" class="note-form">
+      <label for="note-text">Текст заметки</label>
+      <textarea id="note-text" name="noteText" rows="3" maxlength="500" placeholder="Например: Купить молоко" required></textarea>
+      <button class="btn btn-primary" type="submit">Добавить заметку</button>
+    </form>
+  </article>
+
+  <article class="card block">
+    <h2>Заметка с напоминанием</h2>
+    <form id="reminder-form" class="note-form">
+      <label for="reminder-text">Текст заметки</label>
+      <textarea id="reminder-text" name="reminderText" rows="3" maxlength="500" placeholder="Например: Позвонить клиенту" required></textarea>
+
+      <label for="reminder-datetime">Дата и время напоминания</label>
+      <input id="reminder-datetime" name="reminderDatetime" type="datetime-local" required>
+
+      <button class="btn btn-primary" type="submit">Добавить с напоминанием</button>
+    </form>
+  </article>
+
+  <article class="card block notes-block">
+    <h2>Список заметок</h2>
+    <ul id="notes-list" class="notes-list"></ul>
+  </article>
+</section>
